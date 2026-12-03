@@ -309,8 +309,8 @@
       </svg>
     </div>
     <div class="meta-row">
-      <span><strong>Ostatnia aktualizacja:</strong> 3 września 2026</span>
-      <span><strong>Wersja:</strong> 1.2</span>
+      <span><strong>Ostatnia aktualizacja:</strong> 3 grudnia 2026</span>
+      <span><strong>Wersja:</strong> 1.3</span>
       <span><strong>Administrator:</strong> Michał Pełka</span>
     </div>
   </header>
@@ -336,33 +336,38 @@
         <div class="clause-head"><span class="clause-num">02</span><h2>Jakie dane zbieramy</h2></div>
         <ul>
           <li><strong>Dane konta</strong> — adres e-mail, nazwa wyświetlana i zdjęcie profilowe, pobrane od dostawcy logowania (Google, Apple) albo podane przy rejestracji e-mailem i hasłem.</li>
-          <li><strong>Dane profilu w aplikacji</strong> — wybrany awatar, pseudonim, poziom energii, wariant subskrypcji (darmowy / Plus / nielimitowany), statystyki (napisane haiku, komentarze, polubienia) oraz postęp w lekcjach kany i słownictwa.</li>
-          <li><strong>Dane społecznościowe</strong> — lista znajomych, zaproszenia do znajomych, prezenty energii wysyłane i otrzymywane, treści haiku i komentarzy publikowanych w aplikacji.</li>
+          <li><strong>Dane profilu w aplikacji</strong> — wybrany awatar, pseudonim, poziom energii, wariant subskrypcji (darmowy / Plus / nielimitowany), statystyki (napisane haiku, komentarze, polubienia), postęp w lekcjach kany i słownictwa oraz liczba ukończonych lekcji, na podstawie której wyliczany jest Twój poziom.</li>
+          <li><strong>Dane społecznościowe</strong> — lista znajomych, zaproszenia do znajomych, prezenty energii wysyłane i otrzymywane, gotowe wiadomości motywacyjne wysyłane między znajomymi, treści haiku i komentarzy publikowanych w aplikacji.</li>
+          <li><strong>Dane o subskrypcjach</strong> — informacja o zakupionym planie (w tym subskrypcji kupionej w prezencie dla znajomego), jego statusie i odnowieniach, otrzymywana od sklepu za pośrednictwem RevenueCat; szczegóły w §8.</li>
           <li><strong>Dane głosowe</strong> — nagrania mowy przetwarzane podczas ćwiczeń wymowy; szczegóły w §6.</li>
           <li><strong>Identyfikatory reklamowe</strong> — identyfikator reklamowy urządzenia i dane o interakcji z reklamami; szczegóły w §5.</li>
           <li><strong>Dane techniczne i diagnostyczne</strong> — generowane automatycznie przez Firebase w związku z uwierzytelnianiem i utrzymaniem bezpieczeństwa usługi (np. znaczniki czasu operacji, identyfikator konta).</li>
+          <li><strong>Ustawienia</strong> — wybrany język aplikacji (polski, angielski, hiszpański, francuski, włoski lub niemiecki), zapisany lokalnie na Twoim urządzeniu.</li>
         </ul>
+        <div class="note"><strong>Nie mamy dostępu do Twoich kontaktów.</strong> Funkcja „Zaproś znajomych” otwiera systemowe okno udostępniania — to Ty wybierasz w nim aplikację (np. SMS, WhatsApp, Messenger) i odbiorcę. Kotori nie widzi, do kogo wysyłasz zaproszenie.</div>
       </section>
 
       <section class="clause" id="s3">
         <div class="clause-head"><span class="clause-num">03</span><h2>Źródła danych</h2></div>
-        <p>Dane pochodzą bezpośrednio od Ciebie — z formularza rejestracji, ustawień profilu i treści publikowanych w aplikacji — oraz od dostawców logowania (Google Sign-In, Sign in with Apple), którzy przekazują nam adres e-mail, nazwę i zdjęcie profilowe zgodnie z Twoją zgodą wyrażoną w ich własnym systemie logowania.</p>
+        <p>Dane pochodzą bezpośrednio od Ciebie — z formularza rejestracji, ustawień profilu i treści publikowanych w aplikacji — od dostawców logowania (Google Sign-In, Sign in with Apple), którzy przekazują nam adres e-mail, nazwę i zdjęcie profilowe zgodnie z Twoją zgodą wyrażoną w ich własnym systemie logowania, oraz od sklepów z aplikacjami (za pośrednictwem RevenueCat) w zakresie statusu subskrypcji.</p>
       </section>
 
       <section class="clause" id="s4">
         <div class="clause-head"><span class="clause-num">04</span><h2>Cele i podstawy prawne przetwarzania</h2></div>
         <ul>
           <li>Założenie i obsługa konta oraz synchronizacja postępów między urządzeniami — <strong>art. 6 ust. 1 lit. b RODO</strong> (wykonanie umowy).</li>
-          <li>Funkcje społecznościowe: znajomi, ranking, prezenty energii — <strong>art. 6 ust. 1 lit. b i f RODO</strong>.</li>
+          <li>Obsługa subskrypcji, w tym subskrypcji w prezencie i przywracania zakupów — <strong>art. 6 ust. 1 lit. b RODO</strong>.</li>
+          <li>Funkcje społecznościowe: znajomi, poziom widoczny dla znajomych, wiadomości motywacyjne, ranking, prezenty energii — <strong>art. 6 ust. 1 lit. b i f RODO</strong>.</li>
           <li>Wyświetlanie reklam w darmowej wersji aplikacji — <strong>art. 6 ust. 1 lit. a RODO</strong> (zgoda na reklamy spersonalizowane) lub <strong>lit. f</strong> (uzasadniony interes przy reklamach niespersonalizowanych).</li>
           <li>Ćwiczenia wymowy z użyciem mikrofonu — <strong>art. 6 ust. 1 lit. a RODO</strong> (zgoda systemowa udzielana przy pierwszym użyciu funkcji).</li>
-          <li>Bezpieczeństwo i zapobieganie nadużyciom (np. filtr wulgaryzmów w pseudonimach) — <strong>art. 6 ust. 1 lit. f RODO</strong>.</li>
+          <li>Bezpieczeństwo i zapobieganie nadużyciom (np. filtr wulgaryzmów w pseudonimach, limit częstotliwości prezentów, weryfikacja obejrzenia reklamy po stronie serwera) — <strong>art. 6 ust. 1 lit. f RODO</strong>.</li>
         </ul>
       </section>
 
       <section class="clause" id="s5">
         <div class="clause-head"><span class="clause-num">05</span><h2>Reklamy (Google AdMob)</h2></div>
         <p>Darmowa wersja aplikacji wyświetla reklamy dostarczane przez <strong>Google AdMob</strong> — reklamy pełnoekranowe oraz reklamy nagradzane, za których obejrzenie otrzymujesz energię. AdMob może wykorzystywać identyfikator reklamowy urządzenia i dane o interakcjach z reklamami w celu ich dopasowania i pomiaru skuteczności, zgodnie z własną polityką prywatności Google.</p>
+        <p>Aby przyznać energię za reklamę nagradzaną, AdMob przekazuje naszemu serwerowi potwierdzenie obejrzenia reklamy wraz z identyfikatorem Twojego konta w aplikacji.</p>
         <p>Subskrybenci planu „nielimitowany” nie widzą reklam. Subskrybenci planu „Plus” nadal je widzą — subskrypcja w tym wariancie podnosi jedynie dzienny limit energii.</p>
       </section>
 
@@ -370,11 +375,13 @@
         <div class="clause-head"><span class="clause-num">06</span><h2>Mikrofon i rozpoznawanie mowy</h2></div>
         <p>Ćwiczenia wymowy korzystają z mechanizmów rozpoznawania mowy wbudowanych w system operacyjny (iOS/Android). Po udzieleniu zgody na dostęp do mikrofonu Twoja wypowiedź jest przetwarzana w celu porównania jej z oczekiwanym słowem japońskim i natychmiastowego pokazania wyniku.</p>
         <div class="note">Nie zapisujemy ani nie przechowujemy tych nagrań na naszych serwerach — przetwarzanie mowy odbywa się przez usługę rozpoznawania mowy systemu operacyjnego (Apple lub Google), zgodnie z ich własnymi politykami prywatności.</div>
+        <p style="margin-top:14px">Wymowę lektora w lekcjach odtwarzamy z nagrań dołączonych do aplikacji — ta funkcja nie przesyła żadnych Twoich danych.</p>
       </section>
 
       <section class="clause" id="s7">
         <div class="clause-head"><span class="clause-num">07</span><h2>Funkcje społecznościowe</h2></div>
-        <p>Pseudonim, awatar i statystyki (napisane haiku, komentarze, polubienia) mogą być widoczne dla innych użytkowników aplikacji, w tym w rankingu i na liście znajomych. Publikowane haiku i komentarze są widoczne dla innych użytkowników w zależności od ustawień języka. Nie umieszczaj w tych miejscach danych, których nie chcesz ujawniać publicznie.</p>
+        <p>Pseudonim, awatar i statystyki (napisane haiku, komentarze, polubienia) mogą być widoczne dla innych użytkowników aplikacji, w tym w rankingu i na liście znajomych. Publikowane haiku i komentarze są widoczne dla innych użytkowników w zależności od ustawień języka. Twoi znajomi widzą także Twój poziom, wyliczany z liczby ukończonych lekcji. Nie umieszczaj w tych miejscach danych, których nie chcesz ujawniać publicznie.</p>
+        <p>Znajomi mogą wysyłać sobie wyłącznie gotowe wiadomości motywacyjne wybrane z listy w aplikacji (nie da się wysłać własnego tekstu) oraz prezenty energii. Wiadomość lub prezent może wysłać tylko osoba z Twojej listy znajomych. Otrzymane wiadomości widzisz tylko Ty.</p>
       </section>
 
       <section class="clause" id="s8">
@@ -382,21 +389,22 @@
         <p>Do przetwarzania danych korzystamy z następujących podmiotów (podprocesorów):</p>
         <ul>
           <li><strong>Google Firebase</strong> (Google Ireland Ltd.) — uwierzytelnianie, baza danych Firestore i funkcje serwerowe (Cloud Functions), region <strong>europe-west1</strong> (Belgia).</li>
-          <li><strong>Google AdMob</strong> (Google Ireland Ltd.) — wyświetlanie reklam.</li>
+          <li><strong>Google AdMob</strong> (Google Ireland Ltd.) — wyświetlanie reklam i weryfikacja reklam nagradzanych.</li>
+          <li><strong>RevenueCat</strong> (RevenueCat, Inc., USA) — zarządzanie subskrypcjami: otrzymuje od sklepu informacje o zakupie (rodzaj planu, daty zakupu i odnowień, status) powiązane z identyfikatorem Twojego konta w aplikacji i przekazuje nam aktualny status subskrypcji. Jeśli kupujesz subskrypcję w prezencie, zapisujemy identyfikator i pseudonim wybranego znajomego, aby przyznać mu dostęp do planu.</li>
           <li><strong>Google Sign-In</strong> i <strong>Sign in with Apple</strong> (odpowiednio Google Ireland Ltd. i Apple Distribution International) — logowanie do aplikacji.</li>
-          <li><strong>Google Play</strong> i <strong>App Store</strong> — w zakresie danych transakcyjnych zakupów i subskrypcji, jeśli z nich korzystasz.</li>
+          <li><strong>Google Play</strong> i <strong>App Store</strong> — płatności oraz dane transakcyjne zakupów i subskrypcji, jeśli z nich korzystasz. Nie mamy dostępu do danych Twojej karty ani innych danych płatniczych.</li>
         </ul>
         <p>Nie sprzedajemy danych osobowych ani nie udostępniamy ich innym podmiotom w celach marketingowych.</p>
       </section>
 
       <section class="clause" id="s9">
         <div class="clause-head"><span class="clause-num">09</span><h2>Przekazywanie danych poza EOG</h2></div>
-        <p>Niektórzy dostawcy (Google, Apple) mogą przetwarzać dane na serwerach zlokalizowanych poza Europejskim Obszarem Gospodarczym. W takich przypadkach przekazanie odbywa się na podstawie standardowych klauzul umownych zatwierdzonych przez Komisję Europejską lub innego mechanizmu zgodności z RODO stosowanego przez danego dostawcę.</p>
+        <p>Niektórzy dostawcy (Google, Apple, RevenueCat) mogą przetwarzać dane na serwerach zlokalizowanych poza Europejskim Obszarem Gospodarczym, w szczególności w Stanach Zjednoczonych. W takich przypadkach przekazanie odbywa się na podstawie standardowych klauzul umownych zatwierdzonych przez Komisję Europejską, EU–U.S. Data Privacy Framework lub innego mechanizmu zgodności z RODO stosowanego przez danego dostawcę.</p>
       </section>
 
       <section class="clause" id="s10">
         <div class="clause-head"><span class="clause-num">10</span><h2>Okres przechowywania danych</h2></div>
-        <p>Dane konta i profilu przechowujemy przez czas korzystania z aplikacji. Po usunięciu konta dane są usuwane w terminie opisanym w §12, chyba że dłuższe przechowywanie wynika z obowiązków prawnych (np. rozliczeniowych) — wówczas ograniczamy się do danych niezbędnych do spełnienia tych obowiązków.</p>
+        <p>Dane konta i profilu przechowujemy przez czas korzystania z aplikacji. Wiadomości od znajomych są usuwane automatycznie po 30 dniach, a w skrzynce przechowujemy najwyżej 20 najnowszych. Po usunięciu konta dane są usuwane w terminie opisanym w §12, chyba że dłuższe przechowywanie wynika z obowiązków prawnych (np. rozliczeniowych) — wówczas ograniczamy się do danych niezbędnych do spełnienia tych obowiązków.</p>
       </section>
 
       <section class="clause" id="s11">
@@ -408,13 +416,14 @@
 
       <section class="clause" id="s12">
         <div class="clause-head"><span class="clause-num">12</span><h2>Usuwanie konta i danych</h2></div>
-        <p>Konto możesz usunąć samodzielnie w aplikacji: przejdź do zakładki <strong>Profil</strong> i wybierz opcję <strong>„Usuń konto”</strong> na dole ekranu, a następnie potwierdź decyzję. Usunięcie jest natychmiastowe i nieodwracalne — kasuje profil, statystyki, listę znajomych, zaproszenia do znajomych, historię postępów w lekcjach oraz zajmowany pseudonim, a konto logowania (Google/Apple/e-mail) zostaje trwale usunięte z systemu uwierzytelniania.</p>
+        <p>Konto możesz usunąć samodzielnie w aplikacji: przejdź do zakładki <strong>Profil</strong> i wybierz opcję <strong>„Usuń konto”</strong> na dole ekranu, a następnie potwierdź decyzję. Usunięcie jest natychmiastowe i nieodwracalne — kasuje profil, statystyki, listę znajomych (także po stronie Twoich znajomych), zaproszenia do znajomych, otrzymane wiadomości, polubienia, historię postępów w lekcjach oraz zajmowany pseudonim, a konto logowania (Google/Apple/e-mail) zostaje trwale usunięte z systemu uwierzytelniania.</p>
         <p>Przy usuwaniu wybierasz dodatkowo, co ma się stać z opublikowanymi przez Ciebie haiku:</p>
         <ul>
           <li><strong>„Usuń, zostaw haiku”</strong> — konto i dane osobowe znikają, a napisane przez Ciebie haiku pozostają widoczne w aplikacji jako treść bez powiązania z żadnym kontem.</li>
           <li><strong>„Usuń razem z haiku”</strong> — dodatkowo trwale usuwamy wszystkie Twoje haiku wraz z komentarzami i polubieniami, które do nich należą.</li>
         </ul>
         <p>Jeśli z jakiegoś powodu nie masz dostępu do aplikacji, możesz też poprosić o usunięcie konta mailowo — wyślij wiadomość z adresu e-mail powiązanego z kontem na <a href="mailto:m.pelka7@gmail.com?subject=Usuni%C4%99cie%20konta%20Kotori">m.pelka7@gmail.com</a>, w temacie wpisując „Usunięcie konta Kotori” i zaznaczając, czy haiku mają zostać usunięte. W tym trybie dane zostaną usunięte w ciągu 30 dni od potwierdzenia tożsamości.</p>
+        <div class="note"><strong>Usunięcie konta nie anuluje subskrypcji.</strong> Subskrypcją zarządzasz w ustawieniach App Store lub Google Play — anuluj ją tam, aby uniknąć dalszych opłat. Historia transakcji pozostaje w sklepie i w RevenueCat zgodnie z ich obowiązkami prawnymi.</div>
       </section>
 
       <section class="clause" id="s13">
@@ -424,7 +433,7 @@
 
       <section class="clause" id="s14">
         <div class="clause-head"><span class="clause-num">14</span><h2>Bezpieczeństwo</h2></div>
-        <p>Stosujemy techniczne i organizacyjne środki ochrony danych, w tym szyfrowane połączenia (HTTPS/TLS) oraz reguły dostępu do bazy danych (Firestore Security Rules), które ograniczają dostęp do danych wyłącznie do zalogowanego właściciela konta oraz do zakresu niezbędnego dla działania funkcji społecznościowych.</p>
+        <p>Stosujemy techniczne i organizacyjne środki ochrony danych, w tym szyfrowane połączenia (HTTPS/TLS) oraz reguły dostępu do bazy danych (Firestore Security Rules), które ograniczają dostęp do danych wyłącznie do zalogowanego właściciela konta oraz do zakresu niezbędnego dla działania funkcji społecznościowych. Operacje wrażliwe — przyznawanie energii, prezenty, subskrypcje i usuwanie konta — wykonują wyłącznie funkcje serwerowe, a nie sama aplikacja.</p>
       </section>
 
       <section class="clause" id="s15">
